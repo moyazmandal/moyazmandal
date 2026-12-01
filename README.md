@@ -6,7 +6,8 @@
   <img src="https://komarev.com/ghpvc/?username=moyazmandal&label=Profile%20views&color=0e75b6&style=flat" alt="moyazmandal" />
 </p>
 
-- 🌱 I’m currently learning **Node.js**  
+- 🌱 I’m currently learning **C++** (Competitive pRograming)  
+- 🌱 I’m currently learning **React.js**  
 - 👨‍💻 All of my projects are available at [https://moyaz.mandal.com/](https://moyazmandal.vercel.app/)  
 - 💬 Ask me about **HTML, CSS, JavaScript, React.js**  
 - 📫 How to reach me **moyazmandal@gmail.com**  
