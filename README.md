@@ -6,7 +6,7 @@
 </p>
 
 - 🌱 I’m currently learning **Node.js**  
-- 👨‍💻 All of my projects are available at [https://moyaz.functionlog.com/](https://moyaz.functionlog.com/)  
+- 👨‍💻 All of my projects are available at [https://moyaz.mandal.com/](https://moyazmandal.vercel.app/)  
 - 💬 Ask me about **HTML, CSS, JavaScript, React.js**  
 - 📫 How to reach me **moyazmandal@gmail.com**  
 - 📄 Know about my experiences on [My YouTube Channel](https://www.youtube.com/channel/UCZdzCXVa0l8QI5b8896779Q)
