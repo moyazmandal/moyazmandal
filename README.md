@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Moyaz Mandal</h1>
-<h3 align="center">Myself Moyaz Mandal, and I am Competitive Programer || Front-End Web Developer || Each enthusiastic || WordPress Developer from Bangladesh.
+<h3 align="center">I'm Competitive Programer || Front-End Web Developer || Each enthusiastic || WordPress Developer from Bangladesh.
 </h3>
 
 <p align="left">
