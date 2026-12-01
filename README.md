@@ -9,7 +9,7 @@
 - 🌱 I’m currently learning **C++** (Competitive pRograming)  
 - 🌱 I’m currently learning **React.js**  
 - 👨‍💻 All of my projects are available at [https://moyaz.mandal.com/](https://moyazmandal.vercel.app/)  
-- 💬 Ask me about **HTML, CSS, JavaScript, React.js**  
+- 💬 Ask me about **HTML, CSS, JavaScript, C, C++, React.js**  
 - 📫 How to reach me **moyazmandal@gmail.com**  
 - 📄 Know about my experiences on [My YouTube Channel](https://www.youtube.com/channel/UCZdzCXVa0l8QI5b8896779Q)
 
