@@ -66,7 +66,7 @@
   </a>
 </p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=moyazmandal&show_icons=true&locale=en&layout=compact" alt="moyazmandal" /></p>
+<p><img align="left" src="[https://github-readme-stats.vercel.app/api/top-langs?username=moyazmandal&show_icons=true&locale=en&layout=compact](https://moyazmandal.vercel.app/img/moyaz.png)" alt="moyazmandal" /></p>
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=moyazmandal&show_icons=true&locale=en" alt="moyazmandal" /></p>
 
