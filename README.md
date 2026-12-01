@@ -1,5 +1,6 @@
 <h1 align="center">Hi 👋, I'm Moyaz Mandal</h1>
-<h3 align="center">My name is Moyaz Mandal, and I am a Front-End Web Developer and WordPress Developer from Bangladesh.</h3>
+<h3 align="center">Myself Moyaz Mandal, and I am Competitive Programer || Front-End Web Developer || Each enthusiastic || WordPress Developer from Bangladesh.
+</h3>
 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=moyazmandal&label=Profile%20views&color=0e75b6&style=flat" alt="moyazmandal" />
